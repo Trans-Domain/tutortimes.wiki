@@ -1,0 +1,39 @@
+- Users
+    - Organization
+    - Tutors
+    - Students
+
+- Evaluation
+    - Quiz
+    - Question
+
+
+## Organization
+```js
+  router.post("/create-organization", user.organization.create);
+  router.get("/find-organization/:name", user.organization.find);
+  router.get("/find-all-organizations", user.organization.findAll);
+  router.put("/update-organization", user.organization.update);
+  router.delete("/delete-organization", user.organization.delete);
+  router.get("/organization-login", user.organization.login);
+```
+## Tutors
+```js
+  router.post("/create-tutor", user.tutor.create);
+  router.get("/find-all-tutors", user.tutor.findAll);
+  router.get("/find-one-tutor/:id", user.tutor.findOne);
+  router.put("/update-tutor-info", user.tutor.update);
+  router.delete("/delete-tutor", user.tutor.delete);
+  router.get("/tutor-login", user.tutor.login);
+```
+## Students
+```js
+  router.post("/create-student", user.student.create);
+  router.get("/find-all-students", user.student.findAll);
+  router.get("/find-one-student/:id", user.student.findOne);
+  router.put("/update-student-info", user.student.update);
+  router.delete("/delete-student", user.student.delete);
+  router.get("/student-login", user.student.login);
+```
+## Quiz
+## Question
