@@ -36,4 +36,19 @@
   router.get("/student-login", user.student.login);
 ```
 ## Quiz
+```js
+  router.post("/create-quiz", test.quiz.create);
+  router.put("/update-quiz", test.quiz.update);
+  router.get("/find-all-quizzes", test.quiz.findAll);
+  router.get("/find-tutors-quizzes", test.quiz.viewTutors);
+  router.get("/find-one-quiz", test.quiz.findOne);
+  router.delete("/delete-quiz", test.quiz.delete);
+```
 ## Question
+```js
+  router.post("/add-question", test.question.add);
+  router.delete("/delete-question", test.question.delete);
+  router.get("/find-question", test.question.view);
+  router.put("/edit-question", test.question.edit);
+  router.get("/find-all-questions", test.question.findAllByQuiz);
+```
