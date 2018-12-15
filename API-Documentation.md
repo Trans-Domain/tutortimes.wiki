@@ -1,12 +1,40 @@
 - Users
     - Organization
+        - Create Organization
+        - Find One Organization
+        - Find All Organizations
+        - Update One Organization
+        - Delete One Organization
+        - Organization Login
     - Tutors
+        - Create Tutor
+        - Find All Tutors (In a particular organization)
+        - Find One Tutor
+        - Update Tutor Info
+        - Delete One Tutor
+        - Tutor Login
     - Students
+        - Create Student
+        - Find All Students (In a particular organization)
+        - Find One Student
+        - Update Student Info
+        - Delete One Student
+        - Student Login
 
 - Evaluation
     - Quiz
+        - Create Quiz
+        - Update Quiz
+        - Find All Quizzes (In a particular organization)
+        - View All Quizzes a Tutor Owns
+        - Find One Quiz
+        - Delete One QUiz
     - Question
-
+        - Add One Question
+        - Delete One Question
+        - Find One Question
+        - Edit One Question
+        - Find All Questions (In a particular Quiz)
 
 ## Organization
 ```js
