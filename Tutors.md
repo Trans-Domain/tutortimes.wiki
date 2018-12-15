@@ -1,0 +1,7 @@
+- Tutors
+    - Create Tutor
+    - Find All Tutors (In a particular organization)
+    - Find One Tutor
+    - Update Tutor Info
+    - Delete One Tutor
+    - Tutor Login
