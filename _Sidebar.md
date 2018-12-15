@@ -1,8 +1,8 @@
 - Users
-    - Organization
-    - Tutors
-    - Students
+    - [Organization](https://github.com/Trans-Domain/tutortimes/wiki/Organization)
+    - [Tutors](https://github.com/Trans-Domain/tutortimes/wiki/Tutors)
+    - [Students](https://github.com/Trans-Domain/tutortimes/wiki/Students)
 
 - Evaluation
-    - Quiz
-    - Question
+    - [Quiz](https://github.com/Trans-Domain/tutortimes/wiki/Quiz)
+    - [Question](https://github.com/Trans-Domain/tutortimes/wiki/Question)
