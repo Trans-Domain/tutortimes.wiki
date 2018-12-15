@@ -1,0 +1,7 @@
+- Quiz
+    - Create Quiz
+    - Update Quiz
+    - Find All Quizzes (In a particular organization)
+    - View All Quizzes a Tutor Owns
+    - Find One Quiz
+    - Delete One Quiz
