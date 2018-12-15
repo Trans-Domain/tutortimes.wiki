@@ -1,0 +1,7 @@
+- Students
+    - Create Student
+    - Find All Students (In a particular organization)
+    - Find One Student
+    - Update Student Info
+    - Delete One Student
+    - Student Login
