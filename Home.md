@@ -1,9 +1,9 @@
 API Docs for:
 ### Users
  - [Organization](Organization)
- - Tutors
- - Students
+ - [Tutors](Tutors)
+ - [Students](Students)
  
 ### Features
- - Questions
- - Quizzes
+ - [Questions](Questions)
+ - [Quizzes](Quizzes)
