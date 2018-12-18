@@ -1,6 +1,6 @@
 API Docs for:
 ### Users
- - Organization
+ - [Organization](Organization)
  - Tutors
  - Students
  
