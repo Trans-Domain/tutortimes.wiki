@@ -5,5 +5,5 @@ API Docs for:
  - [Students](Students)
  
 ### Features
- - [Questions](Questions)
- - [Quizzes](Quizzes)
+ - [Questions](Question)
+ - [Quizzes](Quiz)
