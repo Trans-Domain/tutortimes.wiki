@@ -16,10 +16,51 @@
 ```
 
 ### Create Organization
-**Path:**
+
+**Path:** `/create-organization`
+
+**Type:** `POST`
+
+**Request:**
 ```js
-/create-organization
+{
+    "name":"Test Name",
+    "address": "Test Address",
+    "dateJoined": "Wed Nov 14 2018 14:22:20 GMT-0800 (Pacific Standard Time)",
+    "password": "password",
+    "email": "test@test.com"
+}
 ```
+**Response:**
+
+_Success:_ 
+```js
+{
+    "success": true,
+    "userDetails": {
+        "name":"Test Name",
+        "address": "Test Address",
+        "email": "test@test.com"
+    }
+}
+```
+_Failure:_
+```js
+{
+    "success": false,
+    "error": {
+        "cause":"Test error response"
+    }
+}
+```
+
+
+### Find One Organization
+
+**Path:** `/find-organization/:organization name:`
+
+**Type:** `GET`
+
 **Request:**
 ```js
 {
