@@ -1,5 +1,5 @@
 - Organization
-    - Create Organization
+    - [Create Organization](#create-organization)
     - Find One Organization
     - Find All Organizations
     - Update One Organization
@@ -13,4 +13,42 @@
   router.put("/update-organization", user.organization.update);
   router.delete("/delete-organization", user.organization.delete);
   router.get("/organization-login", user.organization.login);
+```
+
+### Create Organization
+**Path:**
+```js
+/create-organization
+```
+**Request:**
+```js
+{
+    "name":"Test Name",
+    "address": "Test Address",
+    "dateJoined": "Wed Nov 14 2018 14:22:20 GMT-0800 (Pacific Standard Time)",
+    "password": "password",
+    "email": "test@test.com"
+}
+```
+**Response:**
+
+_Success:_ 
+```js
+{
+    "success": true,
+    "userDetails": {
+        "name":"Test Name",
+        "address": "Test Address",
+        "email": "test@test.com"
+    }
+}
+```
+_Failure:_
+```js
+{
+    "success": false,
+    "error": {
+        "cause":"Test error response"
+    }
+}
 ```
